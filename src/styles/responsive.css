@@ -1,0 +1,92 @@
+/* Media query per tablet e smartphone */
+
+@media (max-width: 800px) {
+  .navbar {
+    padding: 18px 5%;
+    background: rgba(21, 21, 21, 0.9);
+  }
+
+  .nav-logo img {
+    width: 115px;
+  }
+
+  .navbar nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    width: 100%;
+    padding-bottom: 5px;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 130px 6% 100px;
+    background-position: center;
+  }
+
+  .hero-logo img {
+    width: 95%;
+    max-height: 180px;
+  }
+
+  .music-content,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .album-art {
+    max-width: 350px;
+  }
+
+  .section {
+    padding: 80px 7%;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 18px 5%;
+    gap: 15px;
+  }
+
+  .navbar nav {
+    gap: 12px;
+  }
+
+  .navbar nav a,
+  .language-link {
+    font-size: 0.65rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-tagline {
+    font-size: 1.15rem;
+  }
+
+  .scroll-indicator {
+    bottom: 25px;
+  }
+
+  .section h2 {
+    font-size: 3.2rem;
+  }
+
+  .video-placeholder {
+    min-height: 230px;
+  }
+
+  .highlight {
+    grid-template-columns: 45px 1fr;
+    gap: 12px;
+  }
+}

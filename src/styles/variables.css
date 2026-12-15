@@ -1,0 +1,16 @@
+/* Colori, font, variabili */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --black: #151515;
+  --white: #f2eee5;
+  --red: #d92828;
+  --grey: #aaa69d;
+
+  --font-display: 'Archivo Black', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+
+  --navbar-height: 75px;
+  --page-padding: 8%;
+}
